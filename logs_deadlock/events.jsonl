@@ -1,0 +1,6 @@
+{"ts_ns":91742246980,"tid":0,"event":"LOCK_REQ","res_id":0,"seq":1}
+{"ts_ns":91742247090,"tid":0,"event":"LOCK_ACQ","res_id":0,"seq":2}
+{"ts_ns":91742337642,"tid":0,"event":"LOCK_REQ","res_id":1,"seq":3}
+{"ts_ns":91742304485,"tid":1,"event":"LOCK_REQ","res_id":1,"seq":1}
+{"ts_ns":91742304656,"tid":1,"event":"LOCK_ACQ","res_id":1,"seq":2}
+{"ts_ns":91742325786,"tid":1,"event":"LOCK_REQ","res_id":0,"seq":3}

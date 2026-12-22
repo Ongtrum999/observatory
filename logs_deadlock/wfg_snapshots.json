@@ -1,0 +1,15 @@
+[
+  {"ts_ns":91742184462,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":91762308746,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91782439973,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91802563554,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91822705222,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91842850502,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91862970269,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91883093140,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91903240900,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91923398495,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91943584616,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91963799842,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]},
+  {"ts_ns":91983958439,"class":"DEADLOCK","detection_latency_ms":40.102,"edges":[{"from":0,"to":1,"res":1},{"from":1,"to":0,"res":0}],"cycle_detected":true,"cycle_threads":[0,1],"cycle_resources":[1,0]}
+]

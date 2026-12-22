@@ -1,0 +1,4 @@
+{"ts_ns":86941641031,"tid":0,"event":"LOCK_REQ","res_id":0,"seq":1}
+{"ts_ns":86941641322,"tid":0,"event":"LOCK_ACQ","res_id":0,"seq":2}
+{"ts_ns":88941764907,"tid":0,"event":"PROGRESS","res_id":-1,"seq":3}
+{"ts_ns":88941765068,"tid":0,"event":"LOCK_REL","res_id":0,"seq":4}

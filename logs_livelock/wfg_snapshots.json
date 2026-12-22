@@ -1,0 +1,20 @@
+[
+  {"ts_ns":88957329790,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":88977469176,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":88997633385,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89017792178,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89037910506,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89058023418,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89078202222,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89098321593,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89118479016,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89138607397,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89158716231,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89178821482,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89198930163,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89219038336,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89239167479,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89259281102,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89279421255,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]},
+  {"ts_ns":89299560781,"class":"NORMAL_SLOW","detection_latency_ms":0.000,"edges":[],"cycle_detected":false,"cycle_threads":[],"cycle_resources":[]}
+]
